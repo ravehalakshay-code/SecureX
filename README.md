@@ -1,4 +1,4 @@
-# CipherVault - Secure Password Manager
+# SecureX - Secure Password Manager
 
 A modern, secure password manager built with Python and Tkinter featuring end-to-end encryption, cryptographically secure password generation, and a clean GUI.
 
